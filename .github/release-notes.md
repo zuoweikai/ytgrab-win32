@@ -1,11 +1,14 @@
 ## What's new / 更新内容
 
+- **Bundled yt-dlp updated to 2026.12.12.** Fixes YouTube web parsing and Bilibili download errors. If YouTube asks you to "Sign in to confirm you're not a bot", sign in to YouTube in the built-in browser (Cookies: Built-in browser) and retry.
+  **内置 yt-dlp 升级到 2026.12.12。** 修复 YouTube 网页端解析与 B 站下载出错。如遇 YouTube 提示「Sign in to confirm you're not a bot」，在内置浏览器登录 YouTube（Cookies 选「内置浏览器」）后重试即可。
+
+### Earlier / 之前
+
 - **Row numbers.** The task list has a new **#** column first, so you can see how many tasks there are and where each sits in the queue.
   **序号列。** 任务列表最前面新增「#」列，一眼看出共有多少任务、每个任务排在第几。
 - **Xiaohongshu no longer signs you out mid-crawl.** Home pages are read only by opening notes on the page like a person, with a short break every 15–25 notes and a longer one every ~120. If several notes in a row fail to load, YtGrab pauses and slows down. If you do get signed out, sign in again in the built-in browser and the crawl resumes; notes already in the list are skipped. About 4–5 s per note on average.
   **小红书抓取不再中途被登出。** 改为只在页面上像人一样逐条打开笔记，每 15–25 条短暂休息，约每 120 条长休息一次；连续几条读不到会自动暂停并放慢。万一被登出，在内置浏览器重新登录后会自动续抓，已在列表中的笔记直接跳过。平均每条约 4–5 秒。
-
-### Earlier / 之前
 
 - **Playlists are saved under the creator's folder.** A channel's Playlists page (e.g. `youtube.com/@name/playlists`) or a single playlist now saves to `<save folder>\<creator>\<playlist>\`.
   **播放列表按博主归档。** 频道的播放列表页（如 `youtube.com/@name/playlists`）或单个播放列表，现在保存到「保存文件夹\博主名\播放列表名\」。
@@ -75,8 +78,8 @@
   任务列表关闭后保留，未完成的下次打开自动继续。
 - Playlists and channels become one task per video (since the previous version), saved in a subfolder per playlist.
   播放列表和频道展开为每个视频一条任务，按播放列表名存到子文件夹。
-- Includes Deno, yt-dlp 2026.10.26 and latest ffmpeg.
-  内置 Deno、yt-dlp 2026.10.26 与最新 ffmpeg。
+- Includes Deno, yt-dlp 2026.12.12 and latest ffmpeg.
+  内置 Deno、yt-dlp 2026.12.12 与最新 ffmpeg。
 
 ## Download / 下载
 
